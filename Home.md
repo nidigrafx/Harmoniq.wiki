@@ -1,4 +1,4 @@
-**# Harmoniq WebSite**
+# Harmoniq WebSite
 
 The primary goal of this website is to encourage diversity in musical selections by making it easier for users to find concerts for not only their selected artist but for other artists in the same or similar genres as well.  The target audience for our website is anyone who has an interest in music.  There is no specific age group.  
 
