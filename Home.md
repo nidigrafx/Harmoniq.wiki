@@ -1,6 +1,6 @@
 Harmoniq WebSite
 
-The user types in a song or artist or music category (API: Spotify/SoundCloud).  The app will return 10 results of similar songs from either Spotify or SoundCloud.  
+The user types in a song or artist or musical category (API: Spotify/SoundCloud).  The app will return 10 results of similar songs from either Spotify or SoundCloud.  
 
 When the user clicks on the song (API: Ticketmaster):
 1.  The app will return results from Ticketmaster showing the ticket prices for the next show for the selected artist
