@@ -1,5 +1,8 @@
-Harmoniq WebSite
+**# Harmoniq WebSite**
 
+The primary goal of this website is to encourage diversity in musical selections by making it easier for users to find concerts for not only their selected artist but for other artists in the same or similar genres as well.  The target audience for our website is anyone who has an interest in music.  There is no specific age group.  
+
+To use the application:
 The user types in a song or artist or musical category (API: Music Match/SoundCloud).  The app will return 10 results of similar songs from either/or iTunes, Spotify, or SoundCloud.  
 
 When the user clicks on the song (API: Ticketmaster):
