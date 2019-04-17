@@ -8,9 +8,9 @@ When they click on the song (ticket master API):
 
 Side modal for zip code, check browser for location services
 
-Click it for a Ticket
+The user clicks the button or link: "Click it for a Ticket"
 
-It will then connect ticket master API.  Then a map displays for the closest location. (google maps API or map API)
+The app will then connect to the Ticketmaster API and get the relevant information.  Then a map will display that shows the closets location. (google maps API or map API)
 
 Displays video from youtube (on hold)
 
