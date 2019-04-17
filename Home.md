@@ -11,7 +11,7 @@ When the user clicks on the song (API: Ticketmaster):
     - steps 1 and 2 above will repeat for the newly selected song
     - the prior results will be removed (i.e., do not append)
 
-Add a side modal where the user will enter his/her zip code.  Also check the browser location services.
+Add a side modal where the user will enter his/her zip code.  The app will also check the browser location services.
 (Note:  We need to determine how this will be utilized) 
 
 The user clicks the button or link: "Click it for a Ticket"
