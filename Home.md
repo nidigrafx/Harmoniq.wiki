@@ -9,11 +9,11 @@ When they click on the song (API: Ticketmaster):
     - the app will display shows for similar artists ("Here’s something you might be interested in...")
 
 Add a side modal where the user will enter his/her zip code.  Also check the browser location services.
-(Note:  We need to determine how this will be used) 
+(Note:  We need to determine how this will be utilized) 
 
 The user clicks the button or link: "Click it for a Ticket"
 
-The app will then connect to the Ticketmaster API and get the relevant information.  A map will also display that will show the closest location. (Google Maps API)
+The app will then connect to the Ticketmaster API and get the relevant information.  A map will also display that will show the closest location. (API: Google Maps)
 
-Displays video from youtube (on hold)
+Displays video from youtube?? (on hold for now)
 
