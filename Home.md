@@ -1,6 +1,6 @@
 Harmoniq WebSite
 
-User types song or artist or music category it will show a list of similar songs.  (Spotify/Soundcloud APIs)
+The user types in a song or artist or music category.  The app will return 10 results of similar songs.  (Spotify/Soundcloud APIs)
 
 When they click on the song (ticket master API):
 -	Show ticket price  for the closest showing  for the selected artist (will give a pop-up, no results)
