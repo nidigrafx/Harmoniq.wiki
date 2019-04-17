@@ -16,7 +16,7 @@ Add a side modal where the user will enter his/her zip code.  The app will also 
 
 The user clicks the button or link: "Click It for a Ticket"
 
-The app will then connect to the Ticketmaster API and get the relevant information to purchase a ticket.  A map will also display that will show the closest location. (API: Google Maps / Maps Static)
+The app will then connect to the Ticketmaster API and get the relevant information to purchase a ticket.  A map will also display the closest performance location. (API: Google Maps / Maps Static)
 
 Displays video from youtube?? (on hold for now)
 
