@@ -7,6 +7,9 @@ When the user clicks on the song (API: Ticketmaster):
 2.  If there are no shows in Ticketmaster:
     - the app will display a pop-up stating there are no results
     - the app will display shows for similar artists ("Here’s something you might be interested in...")
+3.  The user will have the option to click on any of the 10 songs.
+    - steps 1 and 2 above will repeat for the newly selected song
+    - the prior results will be removed (i.e., do not append)
 
 Add a side modal where the user will enter his/her zip code.  Also check the browser location services.
 (Note:  We need to determine how this will be utilized) 
